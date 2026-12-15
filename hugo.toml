@@ -15,3 +15,7 @@ summaryLength = 15
 
 [services.googleAnalytics]
   id = ''
+
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
