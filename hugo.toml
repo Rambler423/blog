@@ -1,0 +1,17 @@
+baseURL = 'https://example.com/'
+title = 'The Ramble'
+locale = 'en-US'
+defaultContentLanguage = 'en'
+theme = 'lowkey'
+copyright = '{year}'
+enableRobotsTXT = true
+summaryLength = 15
+
+[pagination]
+  pagerSize = 5
+
+[services.disqus]
+  shortname = ''
+
+[services.googleAnalytics]
+  id = ''

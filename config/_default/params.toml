@@ -1,0 +1,11 @@
+isSinglePage = false
+homePagination = false
+description = "Notes on robots, research and the tools I use."
+avatar = "img/rambler.png"
+favicon = "icons/rambler.ico"
+
+[emoji]
+enableEmoji = true
+
+[giscus]
+  enable = false
