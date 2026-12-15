@@ -1,9 +1,7 @@
 ---
-title: "Ahoy There!"
+title: "Howdy!"
 draft: false
 ---
-
-### Howdy!
 
 I talk. A lot. But usually to myself or, when she'll let me, my partner. As good a listener as she is, she's getting tired of listening and I'm getting tired of talking to myself. So I'm launching this self-indulgent space where I can just ramble about whatever is on my mind.
 
